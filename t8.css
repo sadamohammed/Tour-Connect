@@ -1,0 +1,51 @@
+/* Form container styling */
+.form {
+    max-width: 400px; /* Adjust this value as needed */
+    margin: 0 auto; /* Centers the form */
+    padding: 20px; /* Adds some space inside the form */
+    border: 1px solid #ccc; /* Optional border */
+    border-radius: 8px; /* Optional rounded corners */
+  }
+  
+
+.form div {
+    margin-bottom: 8px; /* Reduced margin between form elements */
+}
+
+.form label {
+    display: block;
+    margin-bottom: 4px; /* Reduced margin */
+    font-weight: bold;
+}
+
+.form input, select, textarea, button {
+    width: 100%; /* Makes them take the width of the container */
+    padding: 8px; /* Reduces padding */
+    margin-bottom: 10px; /* Adds space between fields */
+    font-size: 14px; /* Adjusts text size */
+}
+  
+
+.form input[type="radio"] {
+    margin-right: 4px; /* Slightly reduced margin for radio buttons */
+}
+
+.form button {
+    padding: 6px 12px; /* Reduced button padding */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.form button,submit:hover {
+    background-color: #45a049;
+}
+
+/* Responsive design */
+@media (max-width: 500px) {
+    form {
+        max-width: 90%; /* Adjust width for smaller screens */
+        height: auto; /* Allow height to expand naturally */
+    }
+}
